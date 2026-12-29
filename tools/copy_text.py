@@ -18,7 +18,7 @@ COPY = {
         "positions": ["立って", "手とひざをついて", "寝転んで"],
         "devices_title": "Apple Watchが<wbr>なくても使えます。",
         "devices_text": "iPhoneだけで、すべてのコースを最後まで進められます。Apple Watchがあれば、手首でお手本を確認でき、心拍数と消費カロリーも記録されます。",
-        "metrics_alt": "Apple Watchに表示された心拍数とアクティブエネルギー",
+        "next_alt": "トレーニング中のApple Watch。残り時間、コーチのお手本、次の動き「立位ヒップヒンジ」が表示されている",
         "compare_head": ["iPhoneだけ", "Apple Watchで"],
         "compare": [
             ["動くお手本", "大きな画面で", "手首で"],
@@ -31,7 +31,7 @@ COPY = {
         "steps": [
             ["courses", "長さで絞り込めるコース一覧の画面", "コースを選ぶ", "6分、8分、10分、12分以上。長さや強度、「立位のみ」で絞り込めます。"],
             ["workout", "コーチが足踏みのお手本を見せるトレーニング中の画面", "コーチについていく", "お手本と残り時間を見ながら、声に合わせて動きます。画面のコーチをタップすると一時停止します。"],
-            ["today", "連続記録とカレンダーが並ぶ「今日」の画面", "続けた日が見える", "週の目標を決めて、カレンダーで振り返り。「ヘルスケア」を許可すると、ワークアウトとして記録されます。"],
+            ["history", "カレンダーと最近のワークアウトが並ぶ「今日」の画面", "続けた日が見える", "週の目標を決めて、カレンダーで振り返り。「ヘルスケア」を許可すると、ワークアウトとして記録されます。"],
         ],
         "courses_title": "1コース6〜15分、<wbr>全38コース。",
         "courses_text": "寝る前のストレッチから、体幹、筋トレ、ジャンプなしの有酸素まで。器具は使いません。",
@@ -94,7 +94,7 @@ COPY = {
         "positions": ["Standing", "On hands and knees", "Lying down"],
         "devices_title": "No Apple Watch? No problem.",
         "devices_text": "Every course runs from start to finish on iPhone alone. With an Apple Watch, you can see the movements on your wrist and record heart rate and active energy too.",
-        "metrics_alt": "Heart rate and active energy shown on Apple Watch",
+        "next_alt": "Apple Watch during a workout, showing the time left, the coach and the next movement, Standing Hip Hinge",
         "compare_head": ["iPhone only", "On Apple Watch"],
         "compare": [
             ["Animated coach", "On the big screen", "On your wrist"],
@@ -107,7 +107,7 @@ COPY = {
         "steps": [
             ["courses", "Course list with filters for length", "Pick a course", "6, 8, 10, or 12 minutes and up. Filter by length, intensity, or standing only."],
             ["workout", "Workout screen with the coach marching in place", "Follow the coach", "Watch the movement and the time left, and move with the voice. Tap the coach to pause."],
-            ["today", "Today screen with a streak and calendar", "See the days you showed up", "Set a weekly goal and look back on the calendar. If you allow Apple Health, each session is saved there as a workout."],
+            ["history", "Today screen with the calendar and recent workouts", "See the days you showed up", "Set a weekly goal and look back on the calendar. If you allow Apple Health, each session is saved there as a workout."],
         ],
         "courses_title": "38 courses, 6 to 15 minutes each.",
         "courses_text": "From bedtime stretches to core, strength, and cardio without jumping. No equipment.",
@@ -170,7 +170,7 @@ COPY = {
         "positions": ["站着", "手膝撑地", "躺着"],
         "devices_title": "没有 Apple&nbsp;Watch <wbr>也能用。",
         "devices_text": "只用 iPhone 就能完整练完所有课程。有 Apple Watch 的话，抬腕就能看示范，还会记录心率和活动能量。",
-        "metrics_alt": "Apple Watch 上显示的心率和活动能量",
+        "next_alt": "训练中的 Apple Watch，显示剩余时间、小教练示范和下一个动作“站姿髋折叠”",
         "compare_head": ["只用 iPhone", "用 Apple Watch"],
         "compare": [
             ["动画示范", "在大屏幕上看", "在手腕上看"],
@@ -183,7 +183,7 @@ COPY = {
         "steps": [
             ["courses", "可按时长筛选的课程列表", "选一门课程", "6 分钟、8 分钟、10 分钟、12 分钟以上。可以按时长、强度或“全程站立”筛选。"],
             ["workout", "小教练示范原地踏步的训练画面", "跟着小教练做", "看着示范和剩余时间，跟着语音动起来。点一下画面里的小教练就会暂停。"],
-            ["today", "显示连续天数和月历的“今天”页面", "看见坚持的每一天", "设定每周目标，用月历回顾。允许访问“健康”后，每次训练都会记录为体能训练。"],
+            ["history", "显示月历和最近训练的“今天”页面", "看见坚持的每一天", "设定每周目标，用月历回顾。允许访问“健康”后，每次训练都会记录为体能训练。"],
         ],
         "courses_title": "38 门课程，<wbr>每门 6～15 分钟。",
         "courses_text": "从睡前舒展，到核心、力量和没有跳跃的有氧，都不需要器械。",

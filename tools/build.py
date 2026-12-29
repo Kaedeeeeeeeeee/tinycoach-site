@@ -42,7 +42,7 @@ def json_ld(lang, c):
         "operatingSystem": c["os"],
         "inLanguage": ["ja", "en", "zh-Hans"],
         "image": f"{SITE}assets/icon-512.png",
-        "screenshot": [f"{SITE}assets/screens/{lang}-{s}.webp" for s in ("courses", "workout", "today")],
+        "screenshot": [f"{SITE}assets/screens/{lang}-{s}.webp" for s in ("courses", "workout", "history")],
         "installUrl": store_url(lang),
         "featureList": c["features"],
         "isAccessibleForFree": True,
@@ -209,7 +209,7 @@ def page(lang, base, is_root=False):
 <div class="copy">
 <h2>{c["devices_title"]}</h2>
 <p class="sub">{e(c["devices_text"])}</p>
-<div class="watch"><img src="{a}screens/{lang}-watch-metrics.webp" width="422" height="514" alt="{e(c["metrics_alt"])}" loading="lazy"></div>
+<div class="watch"><img src="{a}screens/{lang}-watch-next.webp" width="416" height="496" alt="{e(c["next_alt"])}" loading="lazy"></div>
 </div>
 <table>
 <thead><tr><td></td><th scope="col">{e(c["compare_head"][0])}</th><th scope="col">{e(c["compare_head"][1])}</th></tr></thead>
