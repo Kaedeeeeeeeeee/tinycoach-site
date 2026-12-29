@@ -1,0 +1,477 @@
+{
+ "courses": [
+  {
+   "id": "morning-full-body-wakeup",
+   "group": "stretch",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "squat-to-overhead-reach",
+   "title": {
+    "ja": "朝の全身目覚め",
+    "en": "Morning Full-Body Wake-Up",
+    "zh-hans": "晨间全身唤醒"
+   }
+  },
+  {
+   "id": "beginner-restart",
+   "group": "strength",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "march",
+   "title": {
+    "ja": "ゼロから再スタート",
+    "en": "Beginner Restart",
+    "zh-hans": "零基础重新开始"
+   }
+  },
+  {
+   "id": "desk-reset",
+   "group": "stretch",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "standing-torso-arm-swing",
+   "title": {
+    "ja": "座りすぎリセット",
+    "en": "Quick Desk Reset",
+    "zh-hans": "久坐后快速重启"
+   }
+  },
+  {
+   "id": "pre-work-standing",
+   "group": "strength",
+   "minutes": 8,
+   "level": "moderate",
+   "hero": "alternating-shadow-boxing-hooks",
+   "title": {
+    "ja": "仕事前の立位クイック運動",
+    "en": "Standing Pre-Work Session",
+    "zh-hans": "上班前站姿快练"
+   }
+  },
+  {
+   "id": "ankle-calf-wakeup",
+   "group": "stretch",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "standing-calf-raise",
+   "title": {
+    "ja": "足首とふくらはぎの目覚め",
+    "en": "Ankle & Calf Wake-Up",
+    "zh-hans": "脚踝与小腿唤醒"
+   }
+  },
+  {
+   "id": "full-body-warmup",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "short-range-inchworm",
+   "title": {
+    "ja": "全身トレーニング前ウォームアップ",
+    "en": "Full-Body Workout Warm-Up",
+    "zh-hans": "全身训练前热身"
+   }
+  },
+  {
+   "id": "neck-shoulder-release",
+   "group": "stretch",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "gentle-neck-side-stretch",
+   "title": {
+    "ja": "首・肩ストレッチ",
+    "en": "Neck & Shoulder Release",
+    "zh-hans": "颈肩舒展"
+   }
+  },
+  {
+   "id": "chest-shoulder-opener",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "dynamic-chest-opener",
+   "title": {
+    "ja": "胸・肩オープナー",
+    "en": "Chest & Shoulder Opener",
+    "zh-hans": "胸肩打开"
+   }
+  },
+  {
+   "id": "wrist-support-prep",
+   "group": "strength",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "wrist-circles",
+   "title": {
+    "ja": "手首と支持動作の準備",
+    "en": "Wrist & Support Prep",
+    "zh-hans": "手腕与支撑准备"
+   }
+  },
+  {
+   "id": "gentle-spine-mobility",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "cat-cow",
+   "title": {
+    "ja": "やさしい背骨モビリティ",
+    "en": "Gentle Spine Mobility",
+    "zh-hans": "脊柱温和活动"
+   }
+  },
+  {
+   "id": "hip-mobility",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "low-lunge-rotation-stretch",
+   "title": {
+    "ja": "股関節モビリティ",
+    "en": "Hip Mobility",
+    "zh-hans": "髋部灵活度"
+   }
+  },
+  {
+   "id": "posterior-chain-stretch",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "supine-hamstring-stretch",
+   "title": {
+    "ja": "もも裏ストレッチ",
+    "en": "Hamstring Stretch",
+    "zh-hans": "腿后侧舒展"
+   }
+  },
+  {
+   "id": "glute-hip-release",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "supine-figure-four-stretch",
+   "title": {
+    "ja": "お尻・股関節リリース",
+    "en": "Glute & Hip Release",
+    "zh-hans": "臀髋放松"
+   }
+  },
+  {
+   "id": "thigh-calf-recovery",
+   "group": "stretch",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "side-lying-quad-stretch",
+   "title": {
+    "ja": "太もも・ふくらはぎ回復",
+    "en": "Thigh & Calf Recovery",
+    "zh-hans": "大腿前侧与小腿恢复"
+   }
+  },
+  {
+   "id": "post-core-stretch",
+   "group": "stretch",
+   "minutes": 6,
+   "level": "gentle",
+   "hero": "child-pose",
+   "title": {
+    "ja": "体幹トレーニング後ストレッチ",
+    "en": "Post-Core Stretch",
+    "zh-hans": "核心训练后伸展"
+   }
+  },
+  {
+   "id": "bedtime-mat-stretch",
+   "group": "stretch",
+   "minutes": 10,
+   "level": "gentle",
+   "hero": "child-pose",
+   "title": {
+    "ja": "寝る前のマットストレッチ",
+    "en": "Bedtime Mat Stretch",
+    "zh-hans": "睡前垫上舒展"
+   }
+  },
+  {
+   "id": "deep-core-activation",
+   "group": "core",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "supine-pelvic-tilt",
+   "title": {
+    "ja": "深層体幹の起動",
+    "en": "Deep Core Activation",
+    "zh-hans": "深层核心启动"
+   }
+  },
+  {
+   "id": "wrist-free-supine-core",
+   "group": "core",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "basic-curl-up",
+   "title": {
+    "ja": "手首に負担をかけない仰向け体幹",
+    "en": "Wrist-Free Supine Core",
+    "zh-hans": "无手腕仰卧核心"
+   }
+  },
+  {
+   "id": "oblique-rotation-control",
+   "group": "core",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "alternating-oblique-crunch",
+   "title": {
+    "ja": "腹斜筋と回旋コントロール",
+    "en": "Oblique & Rotation Control",
+    "zh-hans": "侧腹与旋转控制"
+   }
+  },
+  {
+   "id": "plank-foundations",
+   "group": "core",
+   "minutes": 8,
+   "level": "moderate",
+   "hero": "forearm-plank",
+   "title": {
+    "ja": "プランク基礎",
+    "en": "Plank Foundations",
+    "zh-hans": "平板支撑基础"
+   }
+  },
+  {
+   "id": "anti-rotation-stability",
+   "group": "core",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "bird-dog",
+   "title": {
+    "ja": "抗回旋スタビリティ",
+    "en": "Anti-Rotation Stability",
+    "zh-hans": "抗旋转稳定"
+   }
+  },
+  {
+   "id": "dynamic-abs-circuit",
+   "group": "core",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "slow-bicycle-crunch",
+   "title": {
+    "ja": "ダイナミック腹筋サーキット",
+    "en": "Dynamic Abs Circuit",
+    "zh-hans": "动态腹部循环"
+   }
+  },
+  {
+   "id": "posterior-core-back",
+   "group": "core",
+   "minutes": 8,
+   "level": "gentle",
+   "hero": "bird-dog",
+   "title": {
+    "ja": "背面体幹と背中の起動",
+    "en": "Posterior Core & Back",
+    "zh-hans": "后侧核心与背部激活"
+   }
+  },
+  {
+   "id": "core-endurance-advanced",
+   "group": "core",
+   "minutes": 12,
+   "level": "challenging",
+   "hero": "bent-knee-boat-hold",
+   "title": {
+    "ja": "体幹持久力ステップアップ",
+    "en": "Core Endurance Progression",
+    "zh-hans": "核心耐力进阶"
+   }
+  },
+  {
+   "id": "lower-body-foundations",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "squat",
+   "title": {
+    "ja": "下半身基礎",
+    "en": "Lower-Body Foundations",
+    "zh-hans": "下肢基础"
+   }
+  },
+  {
+   "id": "glute-activation",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "glute-bridge",
+   "title": {
+    "ja": "お尻の活性化",
+    "en": "Glute Activation",
+    "zh-hans": "臀部激活"
+   }
+  },
+  {
+   "id": "squat-hip-hinge",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "standing-hip-hinge",
+   "title": {
+    "ja": "スクワットとヒップヒンジ",
+    "en": "Squat & Hip Hinge",
+    "zh-hans": "深蹲与髋折叠"
+   }
+  },
+  {
+   "id": "lunge-single-leg-stability",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "reverse-lunge",
+   "title": {
+    "ja": "ランジと片脚安定",
+    "en": "Lunge & Single-Leg Stability",
+    "zh-hans": "箭步与单腿稳定"
+   }
+  },
+  {
+   "id": "hip-stability-side-glutes",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "side-lying-leg-raise",
+   "title": {
+    "ja": "股関節安定と中臀筋",
+    "en": "Hip Stability & Side Glutes",
+    "zh-hans": "髋稳定与侧臀"
+   }
+  },
+  {
+   "id": "glute-leg-advanced",
+   "group": "strength",
+   "minutes": 12,
+   "level": "challenging",
+   "hero": "split-squat",
+   "title": {
+    "ja": "臀部・脚ステップアップ",
+    "en": "Glute & Leg Progression",
+    "zh-hans": "臀腿进阶"
+   }
+  },
+  {
+   "id": "chest-shoulder-push",
+   "group": "strength",
+   "minutes": 8,
+   "level": "moderate",
+   "hero": "knee-pushup",
+   "title": {
+    "ja": "胸・肩プッシュ入門",
+    "en": "Chest & Shoulder Push Basics",
+    "zh-hans": "胸肩推撑入门"
+   }
+  },
+  {
+   "id": "scapular-wrist-support",
+   "group": "strength",
+   "minutes": 8,
+   "level": "moderate",
+   "hero": "kneeling-push-up-plus",
+   "title": {
+    "ja": "肩甲骨と手首の支持力",
+    "en": "Shoulder Blade & Wrist Support",
+    "zh-hans": "肩胛与手腕支撑"
+   }
+  },
+  {
+   "id": "gentle-low-impact-cardio",
+   "group": "strength",
+   "minutes": 8,
+   "level": "moderate",
+   "hero": "march",
+   "title": {
+    "ja": "やさしい低衝撃有酸素",
+    "en": "Gentle Low-Impact Cardio",
+    "zh-hans": "轻柔低冲击心肺"
+   }
+  },
+  {
+   "id": "shadow-boxing-cardio",
+   "group": "strength",
+   "minutes": 10,
+   "level": "moderate",
+   "hero": "alternating-shadow-boxing-hooks",
+   "title": {
+    "ja": "シャドーボクシング有酸素",
+    "en": "Shadow Boxing Rhythm Cardio",
+    "zh-hans": "影子拳节奏心肺"
+   }
+  },
+  {
+   "id": "cardio-mat-core",
+   "group": "strength",
+   "minutes": 12,
+   "level": "moderate",
+   "hero": "alternating-shadow-boxing-hooks",
+   "title": {
+    "ja": "有酸素からマット体幹へ",
+    "en": "Cardio to Mat Core",
+    "zh-hans": "心肺加垫上核心"
+   }
+  },
+  {
+   "id": "no-barrier-full-body",
+   "group": "strength",
+   "minutes": 10,
+   "level": "gentle",
+   "hero": "squat",
+   "title": {
+    "ja": "ゼロハードル全身基礎",
+    "en": "No-Barrier Full-Body Basics",
+    "zh-hans": "零门槛全身基础"
+   }
+  },
+  {
+   "id": "full-body-strength",
+   "group": "strength",
+   "minutes": 12,
+   "level": "moderate",
+   "hero": "squat",
+   "title": {
+    "ja": "全身筋力ベーシック",
+    "en": "Full-Body Strength Basics",
+    "zh-hans": "全身力量基础"
+   }
+  },
+  {
+   "id": "full-body-advanced-circuit",
+   "group": "strength",
+   "minutes": 15,
+   "level": "challenging",
+   "hero": "split-squat",
+   "title": {
+    "ja": "全身アドバンスサーキット",
+    "en": "Full-Body Advanced Circuit",
+    "zh-hans": "全身进阶循环"
+   }
+  }
+ ],
+ "moves": {
+  "squat": {
+   "ja": "スクワット",
+   "en": "Squat",
+   "zh-hans": "深蹲"
+  },
+  "bird-dog": {
+   "ja": "バードドッグ",
+   "en": "Bird Dog",
+   "zh-hans": "鸟狗式"
+  },
+  "glute-bridge": {
+   "ja": "ヒップリフト",
+   "en": "Glute Bridge",
+   "zh-hans": "臀桥"
+  }
+ }
+}
