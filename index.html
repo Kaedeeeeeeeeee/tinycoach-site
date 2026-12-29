@@ -1,254 +1,350 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tiny Coach</title>
-<link rel="canonical" href="https://tinycoach.zhangshifeng.dev/">
-<meta name="description" content="Tiny Coach: short, equipment-free workouts coached from your Apple Watch.">
+<title>Tiny Coach｜マット1枚・6分からの宅トレアプリ（iPhone・Apple Watch）</title>
+<meta name="description" content="ヨガマット1枚でできる6〜15分の自重トレーニングアプリ。小さなコーチの動くお手本と音声ガイドで、iPhoneだけでもApple Watchでも。全38コース、ダウンロードと1コースは無料です。">
+<link rel="canonical" href="https://tinycoach.zhangshifeng.dev/ja/">
+<link rel="alternate" hreflang="ja" href="https://tinycoach.zhangshifeng.dev/ja/">
+<link rel="alternate" hreflang="en" href="https://tinycoach.zhangshifeng.dev/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tinycoach.zhangshifeng.dev/zh-hans/">
+<link rel="alternate" hreflang="x-default" href="https://tinycoach.zhangshifeng.dev/ja/">
+<meta name="apple-itunes-app" content="app-id=6803132119, affiliate-data=pt=128653551&amp;ct=website">
+<meta name="theme-color" content="#040606">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tiny Coach">
+<meta property="og:title" content="Tiny Coach｜マット1枚・6分からの宅トレアプリ（iPhone・Apple Watch）">
+<meta property="og:description" content="ヨガマット1枚でできる6〜15分の自重トレーニングアプリ。小さなコーチの動くお手本と音声ガイドで、iPhoneだけでもApple Watchでも。全38コース、ダウンロードと1コースは無料です。">
+<meta property="og:url" content="https://tinycoach.zhangshifeng.dev/ja/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:image" content="https://tinycoach.zhangshifeng.dev/assets/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="両手を上げる小さなコーチと「マット1枚、6分から。」の文字">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<style>
-  :root {
-    --bg: #0b0c0a; --surface: #15170f; --line: #262a1c;
-    --fg: #f4f3ea; --muted: #a3a596; --accent: #c8f53c; --accent-ink: #0b0c0a;
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://tinycoach.zhangshifeng.dev/ja/#app",
+   "name": "Tiny Coach",
+   "url": "https://tinycoach.zhangshifeng.dev/ja/",
+   "description": "Tiny Coachは、ヨガマット1枚でできる6〜15分の自重トレーニングを、小さなコーチの動くお手本と音声で案内するiPhone・iPad・Apple Watch対応アプリです。",
+   "applicationCategory": "HealthApplication",
+   "operatingSystem": "iOS 17.0以降、iPadOS 17.0以降、watchOS 10.0以降",
+   "inLanguage": [
+    "ja",
+    "en",
+    "zh-Hans"
+   ],
+   "image": "https://tinycoach.zhangshifeng.dev/assets/icon-512.png",
+   "screenshot": [
+    "https://tinycoach.zhangshifeng.dev/assets/screens/ja-courses.webp",
+    "https://tinycoach.zhangshifeng.dev/assets/screens/ja-workout.webp",
+    "https://tinycoach.zhangshifeng.dev/assets/screens/ja-history.webp"
+   ],
+   "installUrl": "https://apps.apple.com/jp/app/id6803132119?pt=128653551&ct=website&mt=8",
+   "featureList": [
+    "全38コース（1コース6〜15分）",
+    "68種類の動くお手本",
+    "日本語・英語・中国語の音声コーチ",
+    "「ヘルスケア」への記録",
+    "Apple Watchでの心拍数・消費カロリーの記録"
+   ],
+   "isAccessibleForFree": true,
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "無料",
+     "price": "0",
+     "priceCurrency": "JPY",
+     "url": "https://apps.apple.com/jp/app/id6803132119?pt=128653551&ct=website&mt=8"
+    },
+    {
+     "@type": "Offer",
+     "name": "フルアクセス（月額）",
+     "price": "480",
+     "priceCurrency": "JPY",
+     "url": "https://apps.apple.com/jp/app/id6803132119?pt=128653551&ct=website&mt=8"
+    },
+    {
+     "@type": "Offer",
+     "name": "フルアクセス（年額）",
+     "price": "2800",
+     "priceCurrency": "JPY",
+     "url": "https://apps.apple.com/jp/app/id6803132119?pt=128653551&ct=website&mt=8"
+    },
+    {
+     "@type": "Offer",
+     "name": "フルアクセス（買い切り）",
+     "price": "4800",
+     "priceCurrency": "JPY",
+     "url": "https://apps.apple.com/jp/app/id6803132119?pt=128653551&ct=website&mt=8"
+    }
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Shifeng Zhang"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://tinycoach.zhangshifeng.dev/ja/#faq",
+   "inLanguage": "ja",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Apple Watchがなくても使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。iPhoneだけで、コースを選んで最後まで進められます。心拍数と消費カロリーの記録には、Apple Watchが必要です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "対応している機種は？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "iOS 17.0以降のiPhone、iPadOS 17.0以降のiPad、watchOS 10.0以降のApple Watchに対応しています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "無料でどこまで使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「ゼロから再スタート」（8分）は、ずっと無料で使えます。ほかの37コースは内容を確認できますが、始めるにはフルアクセスが必要です。無料トライアルはありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "会員登録やインターネット接続は必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "会員登録は不要です。コース、お手本、音声はアプリに入っているので、トレーニング中は通信なしで使えます。購入と購入の復元には通信が必要です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "必要な道具や広さは？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "器具は使いません。ヨガマット1枚分のスペースがあれば始められます。立ったまま行うコースだけに絞り込むこともできます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "音声は何語に対応していますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "日本語、英語、中国語の音声コーチがあります。アプリの設定で言語を切り替えられます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "データはどこに保存されますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "設定とトレーニングの記録はお使いのデバイスに、ワークアウトは許可した場合にAppleの「ヘルスケア」に保存されます。アプリの改善のため、匿名の使用状況と診断情報を送信しますが、名前、メールアドレス、位置情報、ヘルスケアデータは含みません。設定でいつでもオフにできます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "動画を見ながらの宅トレと何が違いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "動きごとにコーチのお手本、残り時間、音声の案内がまとまっていて、1つずつスキップや一時停止ができます。Apple Watchでも同じコースを進められるので、床の動きでもiPhoneを持ち直さずに次の動きを確認できます。"
+     }
+    }
+   ]
   }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--fg);
-         font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "PingFang SC", "Segoe UI", sans-serif; }
-  a { color: var(--accent); }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
-
-  /* Language switching: every translatable node carries data-t="ja|en|zh". */
-  [data-t] { display: none; }
-  html[data-l="ja"] [data-t="ja"], html[data-l="en"] [data-t="en"], html[data-l="zh"] [data-t="zh"] { display: revert; }
-
-  header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--fg); text-decoration: none; }
-  .brand img { width: 32px; height: 32px; border-radius: 8px; }
-  .langs { display: flex; gap: 4px; }
-  .langs button { font: inherit; font-size: 13px; background: none; color: var(--muted);
-                  border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
-  .langs button[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
-
-  .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 48px 0 72px; }
-  .hero h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.01em; }
-  .hero h1 em { font-style: normal; color: var(--accent); white-space: nowrap; }
-  .hero p.lead { color: var(--muted); font-size: 19px; margin: 0 0 28px; max-width: 34em; }
-  .badge { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px;
-           background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 15px; }
-  .hero .art { position: relative; display: flex; justify-content: center; }
-  .hero .art::before { content: ""; position: absolute; inset: 10% 15%; border-radius: 50%;
-                       background: radial-gradient(closest-side, rgba(200,245,60,0.22), transparent); }
-  .hero .art img { position: relative; width: min(320px, 80vw); height: auto;
-                    -webkit-mask-image: radial-gradient(farthest-side, #000 82%, transparent);
-                    mask-image: radial-gradient(farthest-side, #000 82%, transparent); }
-
-  section { padding: 56px 0; border-top: 1px solid var(--line); }
-  h2 { font-size: clamp(26px, 4vw, 34px); line-height: 1.25; margin: 0 0 12px; }
-  .sub { color: var(--muted); margin: 0 0 32px; max-width: 40em; }
-
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
-  .card .icon { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center;
-                background: rgba(200,245,60,0.12); color: var(--accent); margin-bottom: 14px; }
-  .card h3 { font-size: 17px; margin: 0 0 6px; }
-  .card p { margin: 0; color: var(--muted); font-size: 15px; }
-
-  .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .steps div { counter-increment: s; padding: 4px 0 0 52px; position: relative; }
-  .steps div::before { content: counter(s); position: absolute; left: 0; top: 0; width: 36px; height: 36px;
-                       border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent);
-                       display: grid; place-items: center; font-weight: 700; }
-  .steps h3 { margin: 0 0 4px; font-size: 17px; }
-  .steps p { margin: 0; color: var(--muted); font-size: 15px; }
-
-  .characters { width: 100%; height: auto; border-radius: 18px; margin-top: 32px; display: block; }
-
-  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-  .plans .card h3 { font-size: 20px; }
-  .plans .card.full { border-color: var(--accent); }
-
-  footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
-  footer .row { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; }
-  footer nav { display: flex; gap: 20px; }
-  footer a { color: var(--fg); text-decoration: none; }
-  footer a:hover { color: var(--accent); }
-
-  @media (max-width: 760px) {
-    .hero { grid-template-columns: 1fr; padding-top: 16px; text-align: center; }
-    .hero p.lead { margin-left: auto; margin-right: auto; }
-    .hero .art { order: -1; }
-  }
-</style>
-<script>
-  (function () {
-    var pick = function () {
-      try {
-        var q = new URLSearchParams(location.search).get("lang");
-        if (q === "ja" || q === "en" || q === "zh") return q;
-        var saved = localStorage.getItem("tc-lang");
-        if (saved) return saved;
-      } catch (e) {}
-      var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
-      if (/^ja/i.test(nav)) return "ja";
-      if (/^zh/i.test(nav)) return "zh";
-      return "en";
-    };
-    document.documentElement.setAttribute("data-l", pick());
-  })();
+ ]
+}
 </script>
+<script>(function(){var l=new URLSearchParams(location.search).get("lang"),p={en:"en/",zh:"zh-hans/"}[l];if(p)location.replace(p+location.hash)})()</script>
 </head>
 <body>
+<header class="top wrap">
+<a class="brand" href="ja/"><img src="assets/icon-512.png" width="36" height="36" alt="">Tiny Coach</a>
+<nav aria-label="言語"><a href="ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="en/" lang="en" hreflang="en">English</a><a href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav>
+</header>
+<main>
+<section class="hero">
 <div class="wrap">
-  <header>
-    <a class="brand" href="./"><img src="assets/icon-512.png" alt="">Tiny Coach</a>
-    <div class="langs" role="group" aria-label="Language">
-      <button type="button" data-set="ja" lang="ja">日本語</button>
-      <button type="button" data-set="en" lang="en">EN</button>
-      <button type="button" data-set="zh" lang="zh-Hans">中文</button>
-    </div>
-  </header>
+<div class="copy">
+<h1>マット1枚、6分から。<br>小さなコーチと<wbr>宅トレ。</h1>
+<p class="lead">Tiny Coachは、ヨガマット1枚でできる6〜15分の自重トレーニングを、小さなコーチの動くお手本と音声で案内するiPhone・iPad・Apple Watch対応アプリです。</p>
+<a class="store" href="https://apps.apple.com/jp/app/id6803132119?pt=128653551&amp;ct=website&amp;mt=8"><img src="assets/badges/ja-jp.svg" width="163" height="60" alt="App Storeからダウンロード"></a>
+<p class="note">ダウンロード無料、アプリ内課金あり。iOS 17.0／iPadOS 17.0以降、Apple WatchはwatchOS 10.0以降。</p>
+</div>
+<div class="stage">
+<svg viewBox="0 0 600 600" aria-hidden="true"><defs><linearGradient id="r" x1="0" x2="1"><stop stop-color="#d6ff7a"/><stop offset="1" stop-color="#8fd616"/></linearGradient></defs><path d="M470 455A230 230 0 1 0 300 530C520 530 700 490 1500 545" fill="none" stroke="url(#r)" stroke-width="20" stroke-linecap="round"/></svg>
+<img class="coach" src="assets/coach-cheer.webp" width="513" height="651" alt="緑のヘッドバンドを着けた、Tiny Coachの小さなコーチ" fetchpriority="high">
+<div class="watch"><img src="assets/screens/ja-watch-home.webp" width="422" height="514" alt="Apple Watchで「ゼロから再スタート」を始める画面"></div>
+</div>
+</div>
+</section>
 
-  <div class="hero">
-    <div>
-      <h1>
-        <span data-t="ja" lang="ja">手首に、<em>小さなコーチ</em>を。</span>
-        <span data-t="en">A <em>tiny coach</em> on your wrist.</span>
-        <span data-t="zh" lang="zh-Hans">手腕上的<em>小教练</em>。</span>
-      </h1>
-      <p class="lead">
-        <span data-t="ja" lang="ja">ヨガマット1枚でできる、器具なしの短いワークアウト。iPhone でコースを選んだら、あとは Apple Watch のコーチについていくだけ。</span>
-        <span data-t="en">Short, equipment-free workouts for a single yoga mat. Pick a course on iPhone, then just follow the coach on your Apple Watch.</span>
-        <span data-t="zh" lang="zh-Hans">一张瑜伽垫就能完成的无器械短时训练。在 iPhone 上选好课程，接下来跟着 Apple Watch 上的小教练做就好。</span>
-      </p>
-      <span class="badge">
-        <span data-t="ja" lang="ja">App Store で近日公開</span>
-        <span data-t="en">Coming soon to the App Store</span>
-        <span data-t="zh" lang="zh-Hans">即将登陆 App Store</span>
-      </span>
-    </div>
-    <div class="art"><img src="assets/watch.png" alt="Tiny Coach on Apple Watch" width="300" height="320"></div>
-  </div>
+<section class="moves wrap">
+<h2>立っても、寝転んでも、<wbr>次の動きがわかる。</h2>
+<p class="sub">コーチが動いてお手本を見せ、声で動きの切り替えとポイントを伝えます。床の動きで画面から目を離しても、耳でついていけます。</p>
+<div class="row">
+<figure class="move">
+<video autoplay muted loop playsinline preload="metadata" width="540" height="540" poster="assets/motion/squat.webp" aria-hidden="true"><source src="assets/motion/squat.mp4" type="video/mp4"></video>
+<img src="assets/motion/squat.webp" width="540" height="540" alt="スクワット" loading="lazy">
+<figcaption><b>立って</b> スクワット</figcaption>
+</figure>
+<figure class="move">
+<video autoplay muted loop playsinline preload="metadata" width="540" height="540" poster="assets/motion/bird-dog.webp" aria-hidden="true"><source src="assets/motion/bird-dog.mp4" type="video/mp4"></video>
+<img src="assets/motion/bird-dog.webp" width="540" height="540" alt="バードドッグ" loading="lazy">
+<figcaption><b>手とひざをついて</b> バードドッグ</figcaption>
+</figure>
+<figure class="move">
+<video autoplay muted loop playsinline preload="metadata" width="540" height="540" poster="assets/motion/glute-bridge.webp" aria-hidden="true"><source src="assets/motion/glute-bridge.mp4" type="video/mp4"></video>
+<img src="assets/motion/glute-bridge.webp" width="540" height="540" alt="ヒップリフト" loading="lazy">
+<figcaption><b>寝転んで</b> ヒップリフト</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="devices wrap" id="devices">
+<div class="copy">
+<h2>Apple Watchが<wbr>なくても使えます。</h2>
+<p class="sub">iPhoneだけで、すべてのコースを最後まで進められます。Apple Watchがあれば、手首でお手本を確認でき、心拍数と消費カロリーも記録されます。</p>
+<div class="watch"><img src="assets/screens/ja-watch-next.webp" width="416" height="496" alt="トレーニング中のApple Watch。残り時間、コーチのお手本、次の動き「立位ヒップヒンジ」が表示されている" loading="lazy"></div>
+</div>
+<table>
+<thead><tr><td></td><th scope="col">iPhoneだけ</th><th scope="col">Apple Watchで</th></tr></thead>
+<tbody>
+<tr><th scope="row">動くお手本</th><td>大きな画面で</td><td>手首で</td></tr>
+<tr><th scope="row">音声コーチ</th><td>あり</td><td>あり（iPhoneから転送）</td></tr>
+<tr><th scope="row">一時停止・スキップ</th><td>できる</td><td>できる</td></tr>
+<tr><th scope="row">「ヘルスケア」への記録</th><td>ワークアウトの記録</td><td>ワークアウトの記録と、心拍数・消費カロリー</td></tr>
+<tr><th scope="row">必要なOS</th><td>iOS 17.0以降</td><td>watchOS 10.0以降</td></tr>
+</tbody>
+</table>
+</section>
+
+<div class="light">
+<section class="wrap">
+<h2>選んで、動いて、<wbr>残す。</h2>
+<ol class="steps">
+<li>
+<div class="phone"><img src="assets/screens/ja-courses.webp" width="640" height="1391" alt="長さで絞り込めるコース一覧の画面" loading="lazy"></div>
+<h3>コースを選ぶ</h3>
+<p>6分、8分、10分、12分以上。長さや強度、「立位のみ」で絞り込めます。</p>
+</li>
+<li>
+<div class="phone"><img src="assets/screens/ja-workout.webp" width="640" height="1391" alt="コーチが足踏みのお手本を見せるトレーニング中の画面" loading="lazy"></div>
+<h3>コーチについていく</h3>
+<p>お手本と残り時間を見ながら、声に合わせて動きます。画面のコーチをタップすると一時停止します。</p>
+</li>
+<li>
+<div class="phone"><img src="assets/screens/ja-history.webp" width="640" height="1391" alt="カレンダーと最近のワークアウトが並ぶ「今日」の画面" loading="lazy"></div>
+<h3>続けた日が見える</h3>
+<p>週の目標を決めて、カレンダーで振り返り。「ヘルスケア」を許可すると、ワークアウトとして記録されます。</p>
+</li>
+</ol>
+</section>
+
+<section class="wrap" id="courses">
+<h2>1コース6〜15分、<wbr>全38コース。</h2>
+<p class="sub">寝る前のストレッチから、体幹、筋トレ、ジャンプなしの有酸素まで。器具は使いません。</p>
+<div class="groups">
+<div class="group">
+<h3>ストレッチ・リラックス <span>13コース</span></h3>
+<ul class="cards"><li><img src="assets/poses/squat-to-overhead-reach.webp" width="360" height="360" alt="" loading="lazy"><b>朝の全身目覚め</b><span>6分・やさしい</span></li><li><img src="assets/poses/standing-torso-arm-swing.webp" width="360" height="360" alt="" loading="lazy"><b>座りすぎリセット</b><span>6分・やさしい</span></li><li><img src="assets/poses/child-pose.webp" width="360" height="360" alt="" loading="lazy"><b>寝る前のマットストレッチ</b><span>10分・やさしい</span></li></ul>
+<details><summary>ほかの10コースを見る</summary><ul class="more"><li><span>足首とふくらはぎの目覚め</span><span>6分</span></li><li><span>全身トレーニング前ウォームアップ</span><span>8分</span></li><li><span>首・肩ストレッチ</span><span>6分</span></li><li><span>胸・肩オープナー</span><span>8分</span></li><li><span>やさしい背骨モビリティ</span><span>8分</span></li><li><span>股関節モビリティ</span><span>8分</span></li><li><span>もも裏ストレッチ</span><span>8分</span></li><li><span>お尻・股関節リリース</span><span>8分</span></li><li><span>太もも・ふくらはぎ回復</span><span>8分</span></li><li><span>体幹トレーニング後ストレッチ</span><span>6分</span></li></ul></details>
+</div>
+<div class="group">
+<h3>体幹 <span>8コース</span></h3>
+<ul class="cards"><li><img src="assets/poses/supine-pelvic-tilt.webp" width="360" height="360" alt="" loading="lazy"><b>深層体幹の起動</b><span>8分・やさしい</span></li><li><img src="assets/poses/forearm-plank.webp" width="360" height="360" alt="" loading="lazy"><b>プランク基礎</b><span>8分・中程度</span></li><li><img src="assets/poses/bird-dog.webp" width="360" height="360" alt="" loading="lazy"><b>抗回旋スタビリティ</b><span>10分・中程度</span></li></ul>
+<details><summary>ほかの5コースを見る</summary><ul class="more"><li><span>手首に負担をかけない仰向け体幹</span><span>10分</span></li><li><span>腹斜筋と回旋コントロール</span><span>10分</span></li><li><span>ダイナミック腹筋サーキット</span><span>10分</span></li><li><span>背面体幹と背中の起動</span><span>8分</span></li><li><span>体幹持久力ステップアップ</span><span>12分</span></li></ul></details>
+</div>
+<div class="group">
+<h3>筋力・有酸素 <span>17コース</span></h3>
+<ul class="cards"><li><img src="assets/poses/march.webp" width="360" height="360" alt="" loading="lazy"><b>ゼロから再スタート</b><span>8分・やさしい</span><em>ずっと無料</em></li><li><img src="assets/poses/glute-bridge.webp" width="360" height="360" alt="" loading="lazy"><b>お尻の活性化</b><span>10分・中程度</span></li><li><img src="assets/poses/alternating-shadow-boxing-hooks.webp" width="360" height="360" alt="" loading="lazy"><b>シャドーボクシング有酸素</b><span>10分・中程度</span></li></ul>
+<details><summary>ほかの14コースを見る</summary><ul class="more"><li><span>仕事前の立位クイック運動</span><span>8分</span></li><li><span>手首と支持動作の準備</span><span>6分</span></li><li><span>下半身基礎</span><span>10分</span></li><li><span>スクワットとヒップヒンジ</span><span>10分</span></li><li><span>ランジと片脚安定</span><span>10分</span></li><li><span>股関節安定と中臀筋</span><span>10分</span></li><li><span>臀部・脚ステップアップ</span><span>12分</span></li><li><span>胸・肩プッシュ入門</span><span>8分</span></li><li><span>肩甲骨と手首の支持力</span><span>8分</span></li><li><span>やさしい低衝撃有酸素</span><span>8分</span></li><li><span>有酸素からマット体幹へ</span><span>12分</span></li><li><span>ゼロハードル全身基礎</span><span>10分</span></li><li><span>全身筋力ベーシック</span><span>12分</span></li><li><span>全身アドバンスサーキット</span><span>15分</span></li></ul></details>
+</div>
+</div>
+</section>
 </div>
 
-<section>
-  <div class="wrap">
-    <h2>
-      <span data-t="ja" lang="ja">マットの上で、ちらっと見るだけ</span>
-      <span data-t="en">Made for a quick glance from the mat</span>
-      <span data-t="zh" lang="zh-Hans">在垫子上，瞄一眼就够</span>
-    </h2>
-    <p class="sub">
-      <span data-t="ja" lang="ja">立っていても、ひざをついていても、寝転んでいても。次の動きは手首が教えてくれます。</span>
-      <span data-t="en">Standing, kneeling, or lying down, your wrist tells you what comes next.</span>
-      <span data-t="zh" lang="zh-Hans">无论站着、跪着还是躺着，下一个动作都由手腕告诉你。</span>
-    </p>
-    <div class="grid">
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v6m0 0-3 6m3-6 3 6M7 11l5-2 5 2"/></svg></div>
-        <h3><span data-t="ja" lang="ja">動きで見せるコーチ</span><span data-t="en">A coach you can watch</span><span data-t="zh" lang="zh-Hans">看得懂的动作演示</span></h3>
-        <p><span data-t="ja" lang="ja">小さなキャラクターがお手本を見せ、触覚と音声で切り替えを知らせます。</span><span data-t="en">A friendly character demonstrates each move, with haptics and voice cues for every switch.</span><span data-t="zh" lang="zh-Hans">小人示范每个动作，切换时用震动和语音提醒你。</span></p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
-        <h3><span data-t="ja" lang="ja">38 のコース</span><span data-t="en">38 courses</span><span data-t="zh" lang="zh-Hans">38 门课程</span></h3>
-        <p><span data-t="ja" lang="ja">ストレッチ、体幹、筋トレ、低負荷の有酸素まで。1回 6〜15 分。</span><span data-t="en">Stretching, core, strength, and low-impact cardio, 6 to 15 minutes each.</span><span data-t="zh" lang="zh-Hans">拉伸、核心、力量到低冲击有氧，每次 6 到 15 分钟。</span></p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>
-        <h3><span data-t="ja" lang="ja">Apple ヘルスケアと連携</span><span data-t="en">Works with Apple Health</span><span data-t="zh" lang="zh-Hans">与 Apple 健康联动</span></h3>
-        <p><span data-t="ja" lang="ja">心拍数と消費カロリーを表示し、ワークアウトを「ヘルスケア」に記録します。</span><span data-t="en">See heart rate and active energy live, and save each workout to Health.</span><span data-t="zh" lang="zh-Hans">实时显示心率和活动能量，并把每次训练记录到“健康”。</span></p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-        <h3><span data-t="ja" lang="ja">オフラインでプライベート</span><span data-t="en">Offline and private</span><span data-t="zh" lang="zh-Hans">离线使用，保护隐私</span></h3>
-        <p><span data-t="ja" lang="ja">アカウント不要、広告なし。個人情報やヘルスケアデータは収集せず、匿名の利用統計も設定でオフにできます。</span><span data-t="en">No account, no ads. No personal or Health data is collected, and anonymous usage stats can be turned off in Settings.</span><span data-t="zh" lang="zh-Hans">无需账号，没有广告。不收集个人信息和健康数据，匿名使用统计也可以在设置中关闭。</span></p>
-      </div>
-    </div>
-  </div>
+<section class="wall">
+<div class="wrap">
+<h2>68の動きを、<wbr>ぜんぶコーチが実演。</h2>
+<p class="sub">スクワットもバードドッグも、名前を知らなくて大丈夫。見たとおりに動けば始められます。</p>
+</div>
+<div class="strip" tabindex="0" role="region" aria-label="コーチが見せる68種類の動きの一覧"><img src="assets/poses/all-68.webp" width="2720" height="640" alt="コーチが見せる68種類の動きの一覧" loading="lazy"></div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>
-      <span data-t="ja" lang="ja">使い方は 3 ステップ</span>
-      <span data-t="en">Three steps</span>
-      <span data-t="zh" lang="zh-Hans">三步开始</span>
-    </h2>
-    <div class="steps">
-      <div>
-        <h3><span data-t="ja" lang="ja">iPhone で選ぶ</span><span data-t="en">Choose on iPhone</span><span data-t="zh" lang="zh-Hans">在 iPhone 上选课</span></h3>
-        <p><span data-t="ja" lang="ja">大きな画面でゆっくりコースを選びます。</span><span data-t="en">Browse courses comfortably on the big screen.</span><span data-t="zh" lang="zh-Hans">在大屏幕上从容挑选课程。</span></p>
-      </div>
-      <div>
-        <h3><span data-t="ja" lang="ja">Watch で始める</span><span data-t="en">Start on Apple Watch</span><span data-t="zh" lang="zh-Hans">在 Apple Watch 上开始</span></h3>
-        <p><span data-t="ja" lang="ja">コースは自動で Watch に届きます。マットに乗ってスタート。</span><span data-t="en">The course arrives on your Watch. Step onto the mat and go.</span><span data-t="zh" lang="zh-Hans">课程会自动同步到手表，站上垫子就能开始。</span></p>
-      </div>
-      <div>
-        <h3><span data-t="ja" lang="ja">コーチについていく</span><span data-t="en">Follow the coach</span><span data-t="zh" lang="zh-Hans">跟着小教练做</span></h3>
-        <p><span data-t="ja" lang="ja">一時停止もスキップも手首でワンタップ。</span><span data-t="en">Pause or skip with a single tap on your wrist.</span><span data-t="zh" lang="zh-Hans">暂停、跳过，手腕上点一下就行。</span></p>
-      </div>
-    </div>
-    <img class="characters" src="assets/characters.jpg" alt="The Tiny Coach character" width="1200" height="800" loading="lazy">
-  </div>
+<div class="light">
+<section class="wrap" id="price">
+<h2>1コースは、<wbr>ずっと無料。</h2>
+<p class="sub">まずは無料のコースで、コーチの声とお手本が自分に合うか確かめてください。ほかの37コースは、フルアクセスで使えます。</p>
+<div class="pricing">
+<div class="free"><h3>無料</h3><p class="big">0円</p><p>「ゼロから再スタート」（8分）。立ったままできる、負担の少ない動きのコースです。期限はありません。</p></div>
+<div class="full"><h3>フルアクセス</h3><p>全38コースが使えます。どれを選んでも内容は同じです。</p><ul><li><span>月額</span><b>480円</b><small>毎月自動更新</small></li><li><span>年額</span><b>2,800円</b><small>毎年自動更新</small></li><li><span>買い切り</span><b>4,800円</b><small>1回のお支払い</small></li></ul></div>
+</div>
+<p class="note">価格は日本のApp Storeのものです（2026年12月時点）。無料トライアルはありません。月額・年額は、App Storeのアカウント設定からいつでも解約できます。</p>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>
-      <span data-t="ja" lang="ja">まずは無料で</span>
-      <span data-t="en">Start free</span>
-      <span data-t="zh" lang="zh-Hans">先免费试试</span>
-    </h2>
-    <p class="sub">
-      <span data-t="ja" lang="ja">「ゼロから再スタート」コースはずっと無料。気に入ったらフルアクセスですべてのコースを。</span>
-      <span data-t="en">The Beginner Restart course is free forever. Unlock every course with Full Access when you are ready.</span>
-      <span data-t="zh" lang="zh-Hans">“零基础重新开始”课程永久免费。喜欢的话，再用完整版解锁全部课程。</span>
-    </p>
-    <div class="plans">
-      <div class="card">
-        <h3><span data-t="ja" lang="ja">無料</span><span data-t="en">Free</span><span data-t="zh" lang="zh-Hans">免费</span></h3>
-        <p><span data-t="ja" lang="ja">「ゼロから再スタート」コース。負担の少ない立位運動で、運動習慣を取り戻します。</span><span data-t="en">Beginner Restart: low-barrier standing moves to rebuild an easy exercise habit.</span><span data-t="zh" lang="zh-Hans">“零基础重新开始”：用低门槛站姿动作，重新建立运动习惯。</span></p>
-      </div>
-      <div class="card full">
-        <h3><span data-t="ja" lang="ja">フルアクセス</span><span data-t="en">Full Access</span><span data-t="zh" lang="zh-Hans">完整版</span></h3>
-        <p><span data-t="ja" lang="ja">全コースと今後追加されるプラン。月額・年額・買い切りから選べます。</span><span data-t="en">Every course plus upcoming plans. Monthly, annual, or a one-time purchase.</span><span data-t="zh" lang="zh-Hans">全部课程和后续新增的计划，可选月付、年付或一次性买断。</span></p>
-      </div>
-    </div>
-  </div>
+<section class="wrap" id="faq">
+<h2>よくある質問</h2>
+<dl class="faq">
+<div><dt>Apple Watchがなくても使えますか？</dt><dd>はい。iPhoneだけで、コースを選んで最後まで進められます。心拍数と消費カロリーの記録には、Apple Watchが必要です。</dd></div>
+<div><dt>対応している機種は？</dt><dd>iOS 17.0以降のiPhone、iPadOS 17.0以降のiPad、watchOS 10.0以降のApple Watchに対応しています。</dd></div>
+<div><dt>無料でどこまで使えますか？</dt><dd>「ゼロから再スタート」（8分）は、ずっと無料で使えます。ほかの37コースは内容を確認できますが、始めるにはフルアクセスが必要です。無料トライアルはありません。</dd></div>
+<div><dt>会員登録やインターネット接続は必要ですか？</dt><dd>会員登録は不要です。コース、お手本、音声はアプリに入っているので、トレーニング中は通信なしで使えます。購入と購入の復元には通信が必要です。</dd></div>
+<div><dt>必要な道具や広さは？</dt><dd>器具は使いません。ヨガマット1枚分のスペースがあれば始められます。立ったまま行うコースだけに絞り込むこともできます。</dd></div>
+<div><dt>音声は何語に対応していますか？</dt><dd>日本語、英語、中国語の音声コーチがあります。アプリの設定で言語を切り替えられます。</dd></div>
+<div><dt>データはどこに保存されますか？</dt><dd>設定とトレーニングの記録はお使いのデバイスに、ワークアウトは許可した場合にAppleの「ヘルスケア」に保存されます。アプリの改善のため、匿名の使用状況と診断情報を送信しますが、名前、メールアドレス、位置情報、ヘルスケアデータは含みません。設定でいつでもオフにできます。</dd></div>
+<div><dt>動画を見ながらの宅トレと何が違いますか？</dt><dd>動きごとにコーチのお手本、残り時間、音声の案内がまとまっていて、1つずつスキップや一時停止ができます。Apple Watchでも同じコースを進められるので、床の動きでもiPhoneを持ち直さずに次の動きを確認できます。</dd></div>
+</dl>
 </section>
 
-<footer>
-  <div class="wrap row">
-    <span>© 2026 Tiny Coach</span>
-    <nav>
-      <a href="privacy/"><span data-t="ja" lang="ja">プライバシーポリシー</span><span data-t="en">Privacy Policy</span><span data-t="zh" lang="zh-Hans">隐私政策</span></a>
-      <a href="mailto:f.shera.09@gmail.com"><span data-t="ja" lang="ja">お問い合わせ</span><span data-t="en">Contact</span><span data-t="zh" lang="zh-Hans">联系我们</span></a>
-    </nav>
-  </div>
+<section class="wrap" id="support">
+<div class="support">
+<div>
+<h2>サポート・お問い合わせ</h2>
+<p>使い方、購入、不具合のご相談はメールで受け付けています。機種名、OSとアプリのバージョンを添えていただくと、状況を確認しやすくなります。</p>
+</div>
+<div class="contact">
+<a class="mail" href="mailto:f.shera.09@gmail.com?subject=Tiny%20Coach">f.shera.09@gmail.com</a>
+<p class="other"><a href="en/#support" lang="en" hreflang="en">Support in English</a><a href="zh-hans/#support" lang="zh-Hans" hreflang="zh-Hans">简体中文支持</a></p>
+</div>
+</div>
+<p class="note">体調に不安がある方は、運動を始める前に医師にご相談ください。痛みや違和感があるときは、すぐに中止してください。</p>
+</section>
+</div>
+
+<section class="wrap">
+<div class="mat">
+<div>
+<h2>マットを敷いたら、<wbr>始めよう。</h2>
+<p>8分の「ゼロから再スタート」は、ずっと無料です。</p>
+<a class="store" href="https://apps.apple.com/jp/app/id6803132119?pt=128653551&amp;ct=website&amp;mt=8"><img src="assets/badges/ja-jp.svg" width="163" height="60" alt="App Storeからダウンロード"></a>
+</div>
+<img src="assets/coach-wave.webp" width="353" height="663" alt="" loading="lazy">
+</div>
+</section>
+</main>
+<footer class="wrap">
+<span>© 2026 Shifeng Zhang</span>
+<nav aria-label="フッター">
+<a href="privacy/#ja">プライバシーポリシー</a>
+<a href="#support">サポート・お問い合わせ</a>
+<a href="https://www.instagram.com/tinycoach_app/">Instagram</a>
+<a href="https://www.youtube.com/@tinycoach_app">YouTube</a>
+</nav>
 </footer>
-
-<script>
-  (function () {
-    var root = document.documentElement;
-    var buttons = document.querySelectorAll(".langs button");
-    var sync = function () {
-      var l = root.getAttribute("data-l");
-      root.lang = l === "zh" ? "zh-Hans" : l;
-      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === l)); });
-    };
-    buttons.forEach(function (b) {
-      b.addEventListener("click", function () {
-        root.setAttribute("data-l", b.dataset.set);
-        try { localStorage.setItem("tc-lang", b.dataset.set); } catch (e) {}
-        sync();
-      });
-    });
-    sync();
-  })();
-</script>
-<noscript><style>[data-t="en"] { display: revert; }</style></noscript>
 </body>
 </html>

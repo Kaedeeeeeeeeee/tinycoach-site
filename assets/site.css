@@ -1,0 +1,183 @@
+/* Colours come from the app: canvas, coach ivory, headband lime, and the dark olive it uses for text on light. */
+:root {
+  --canvas: #040606; --ivory: #f7f4ea; --lime: #b8ff35; --olive: #3d6b00; --mat: #1b211e; --ink: #14170f;
+  --round: ui-rounded, "SF Pro Rounded", -apple-system, "Hiragino Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--canvas); color: var(--ivory); overflow-wrap: break-word;
+  font: 17px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif; }
+:lang(zh-Hans) body, html:lang(zh-Hans) body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+html:lang(en) body { line-height: 1.6; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+a:focus-visible, summary:focus-visible, .strip:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; border-radius: 6px; }
+.light a:focus-visible, .light summary:focus-visible { outline-color: var(--olive); }
+.wrap { width: 100%; max-width: 1168px; margin-inline: auto; padding-inline: 20px; }
+section { padding-block: 72px; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2 { font-weight: 800; line-height: 1.25; letter-spacing: -.01em; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
+h1 { font-size: clamp(33px, 8.9vw, 60px); }
+h2 { font-size: clamp(28px, 7vw, 44px); }
+h3 { font-size: 20px; line-height: 1.4; }
+.sub { margin-top: 16px; max-width: 42em; color: #c3c6ba; }
+.note { font-size: 14px; line-height: 1.65; color: #a9ad9f; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; position: relative; z-index: 2; }
+.brand { display: flex; align-items: center; gap: 10px; font: 700 18px/1 var(--round); text-decoration: none; white-space: nowrap; }
+.brand img { border-radius: 9px; }
+.top nav { display: flex; font-size: 13px; }
+.top nav a { padding: 10px 7px; text-decoration: none; color: #a9ad9f; white-space: nowrap; }
+.top nav a[aria-current] { color: var(--lime); font-weight: 600; }
+
+/* Hero: the open ring from the app icon runs on as a ribbon off the right edge. */
+.hero { padding-block: 28px 40px; overflow: hidden; overflow: clip; }
+.lead { margin-top: 20px; max-width: 34em; color: #dcdccf; }
+.store { display: inline-block; margin-top: 28px; }
+.store img { height: 60px; width: auto; }
+.hero .note { margin-top: 16px; max-width: 36em; }
+.stage { position: relative; width: min(100%, 520px); aspect-ratio: 1; margin: 36px auto 0; }
+.stage svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.stage .coach { position: absolute; left: 50%; bottom: 5%; width: 68%; transform: translateX(-54%); }
+.watch { background: #000; border: 7px solid #30352f; border-radius: 27%/23%; padding: 5%; box-shadow: 0 0 0 1px #50564d, 0 18px 40px #000a; }
+.watch img { width: 100%; border-radius: 18%/15%; }
+.stage .watch { position: absolute; right: 0; bottom: 3%; width: 33%; }
+
+.moves .row { display: grid; gap: 8px; margin-top: 28px; }
+.move { text-align: center; }
+.move video { width: 100%; max-width: 420px; margin: auto; }
+.move img { display: none; }
+.move figcaption { margin-top: -8px; position: relative; color: #c3c6ba; font-size: 15px; }
+.move b { display: block; color: var(--lime); font-size: 19px; }
+
+.devices { display: grid; gap: 36px; }
+.devices .watch { width: 168px; margin: 32px auto 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; align-self: center; }
+th, td { padding: 16px 6px; text-align: left; vertical-align: top; border-bottom: 1px solid #2b322e; }
+thead th { font-size: 15px; white-space: nowrap; }
+thead th:last-child { color: var(--lime); }
+tbody th { font-weight: 400; color: #a9ad9f; padding-left: 0; width: 27%; }
+thead td { padding-left: 0; }
+
+.light { background: var(--ivory); color: var(--ink); }
+.light .sub, .light .note { color: #575b4d; }
+.steps { display: grid; gap: 48px; margin-top: 40px; }
+.phone { width: 236px; margin: 0 auto 24px; padding: 7px; background: #0c0e0c; border-radius: 40px; box-shadow: 0 0 0 1px #777b6e, 0 24px 48px -20px #14170f66; }
+.phone img { border-radius: 33px; }
+.steps h3, .steps p { max-width: 340px; margin-inline: auto; }
+.steps p { margin-top: 6px; font-size: 16px; color: #41453a; }
+
+#courses { padding-top: 24px; }
+.groups { display: grid; gap: 48px; margin-top: 40px; }
+.group > h3 { display: flex; align-items: baseline; gap: 10px; font-size: 22px; font-weight: 700; }
+.group > h3 span { font-size: 15px; font-weight: 400; color: #575b4d; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.cards li { font-size: 13px; line-height: 1.45; }
+.cards img { width: 100%; border-radius: 18px; background: var(--canvas); margin-bottom: 8px; }
+.cards b { display: block; }
+.cards span { color: #575b4d; }
+.cards em { display: table; margin-top: 4px; padding: 1px 8px; border-radius: 99px; background: var(--lime); font-size: 12px; font-weight: 700; font-style: normal; }
+details { margin-top: 18px; border-top: 1px solid #d5d2c4; }
+summary { padding: 14px 0; cursor: pointer; font-weight: 600; font-size: 16px; color: var(--olive); }
+.more li { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid #e3e0d3; font-size: 15px; line-height: 1.5; }
+.more li span:last-child { white-space: nowrap; color: #575b4d; }
+
+.wall { padding-bottom: 56px; }
+.strip { margin-top: 32px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #50564d transparent; }
+.strip img { width: 1530px; max-width: none; margin-inline: auto; }
+
+.pricing { display: grid; gap: 16px; margin-top: 32px; }
+.pricing > div { padding: 28px 24px; border-radius: 28px; }
+.free { background: var(--lime); }
+.free .big { font: 800 52px/1.2 var(--round); margin: 6px 0 10px; }
+.full { background: var(--canvas); color: var(--ivory); }
+.full > p { color: #c3c6ba; margin-top: 4px; }
+.full ul { margin-top: 16px; }
+.full li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 14px 0; border-top: 1px solid #2b322e; }
+.full li b { font: 700 26px/1.2 var(--round); }
+.full li small { grid-column: 1/-1; font-size: 14px; color: #a9ad9f; }
+.pricing + .note { margin-top: 20px; max-width: 48em; }
+
+#faq { padding-top: 24px; }
+.faq { margin-top: 24px; }
+.faq div { padding: 22px 0; border-top: 1px solid #d5d2c4; }
+.faq dt { font-weight: 700; font-size: 18px; line-height: 1.5; }
+.faq dd { margin-top: 6px; color: #41453a; font-size: 16px; }
+
+#support { padding-top: 0; }
+.support { display: grid; gap: 24px; padding: 32px 24px; border-radius: 28px; background: #fff; }
+.support h2 { font-size: 26px; }
+.support p { margin-top: 10px; }
+.mail { display: inline-block; font-weight: 700; font-size: 19px; color: var(--olive); padding: 6px 0; }
+.support .other { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; }
+.other a { padding: 6px 0; }
+#support > .note { margin-top: 20px; }
+
+/* The closing call to action is the coach standing on a lime mat. */
+.mat { position: relative; display: grid; padding: 40px 28px 0; border-radius: 32px; background: var(--lime); color: var(--ink); }
+.mat p { margin-top: 8px; font-size: 18px; }
+.mat .store { margin-top: 20px; }
+.mat > img { width: 150px; margin: 20px auto 0; }
+.mat a:focus-visible { outline-color: var(--ink); }
+
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 8px 40px; font-size: 14px; color: #a9ad9f; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
+footer a { padding: 8px 0; text-decoration: none; color: var(--ivory); }
+footer a:hover, .top nav a:hover { color: var(--lime); }
+
+@media (max-width: 639px) {
+  /* The floor moves only fill the middle of their square clips. */
+  .move:nth-child(n+2) :is(video, img) { aspect-ratio: 3/2; object-fit: cover; object-position: 50% 75%; }
+  .move:nth-child(n+2) figcaption { margin-top: 0; }
+  .move { margin-bottom: 20px; }
+}
+@media (min-width: 640px) {
+  .moves .row { grid-template-columns: repeat(3, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .phone { width: min(100%, 250px); }
+  .cards { gap: 16px; }
+  .cards li { font-size: 15px; }
+  .more { columns: 2; column-gap: 40px; }
+  .more li { break-inside: avoid; }
+  .pricing { grid-template-columns: 1fr 1.4fr; }
+  .pricing > div { padding: 36px; }
+  .mat { grid-template-columns: 1fr auto; align-items: center; padding: 0 56px; }
+  .mat > div { padding-block: 48px; }
+  .mat > img { width: 180px; margin: 28px 0 0; align-self: end; }
+  .support { grid-template-columns: 1.4fr 1fr; padding: 40px; align-items: center; }
+}
+@media (min-width: 960px) {
+  section { padding-block: 112px; }
+  .top nav { font-size: 15px; }
+  .top nav a { padding-inline: 12px; }
+  h1 { font-size: 50px; }
+  .hero { padding-block: 32px 72px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+  .stage { margin-top: 0; }
+  .moves { padding-top: 64px; }
+  .devices { grid-template-columns: 1fr 1.25fr; gap: 72px; padding-top: 48px; }
+  .devices .watch { margin-inline: 0; width: 200px; }
+  th, td { padding-block: 20px; }
+  .phone { width: 280px; }
+  .groups { grid-template-columns: repeat(3, 1fr); gap: 40px; align-items: start; }
+  .cards { gap: 10px; }
+  .cards li { font-size: 13px; }
+  .more { columns: 1; }
+  .faq { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+  .wall { padding-bottom: 96px; }
+}
+@media (min-width: 1530px) { .strip img { width: 100%; max-width: 1900px; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .move video { display: none; }
+  .move img { display: block; width: 100%; max-width: 420px; margin: auto; }
+}
+
+/* Guide articles; see tools/templates/ja/guide. */
+.article { max-width: 760px; padding-block: 48px 80px; }
+.article h1 { font-size: clamp(28px, 6vw, 40px); }
+.article h2 { font-size: 24px; margin-top: 48px; }
+.article p, .article ul { margin-top: 16px; }
+.article ul { list-style: disc; padding-left: 1.3em; }
+.article a { color: var(--olive); }
