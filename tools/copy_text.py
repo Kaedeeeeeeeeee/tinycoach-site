@@ -168,7 +168,7 @@ COPY = {
         "moves_title": "站着、躺着，<wbr>都知道下一步做什么。",
         "moves_text": "小教练用动画示范每个动作，并用语音提示动作切换和要领。做地面动作看不到屏幕时，用耳朵也能跟上。",
         "positions": ["站着", "手膝撑地", "躺着"],
-        "devices_title": "没有 Apple Watch <wbr>也能用。",
+        "devices_title": "没有 Apple&nbsp;Watch <wbr>也能用。",
         "devices_text": "只用 iPhone 就能完整练完所有课程。有 Apple Watch 的话，抬腕就能看示范，还会记录心率和活动能量。",
         "metrics_alt": "Apple Watch 上显示的心率和活动能量",
         "compare_head": ["只用 iPhone", "用 Apple Watch"],

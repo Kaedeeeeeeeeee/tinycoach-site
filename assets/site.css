@@ -48,7 +48,7 @@ h3 { font-size: 20px; line-height: 1.4; }
 .move { text-align: center; }
 .move video { width: 100%; max-width: 420px; margin: auto; }
 .move img { display: none; }
-.move figcaption { margin-top: -28px; position: relative; color: #c3c6ba; font-size: 15px; }
+.move figcaption { margin-top: -8px; position: relative; color: #c3c6ba; font-size: 15px; }
 .move b { display: block; color: var(--lime); font-size: 19px; }
 
 .devices { display: grid; gap: 36px; }
