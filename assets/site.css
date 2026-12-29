@@ -132,6 +132,20 @@ footer a:hover, .top nav a:hover { color: var(--lime); }
   .move:nth-child(n+2) figcaption { margin-top: 0; }
   .move { margin-bottom: 20px; }
 }
+/* Narrow phones: the full-size header needs 390px. Below that the name ran into the language links, so it shrinks; wrapping is the fallback for wider fonts. */
+@media (max-width: 389.98px) {
+  .top { flex-wrap: wrap; gap: 0 8px; }
+  .brand { gap: 8px; font-size: 16px; }
+  .brand img { flex: none; width: 28px; height: 28px; border-radius: 7px; }
+  .top nav { margin-right: -7px; }
+}
+@media (max-width: 359.98px) {
+  .top { column-gap: 6px; }
+  .brand { gap: 6px; font-size: 14px; }
+  .brand img { width: 24px; height: 24px; border-radius: 6px; }
+  .top nav { margin-right: -5px; font-size: 12px; }
+  .top nav a { padding: 12px 5px; }
+}
 @media (min-width: 640px) {
   .moves .row { grid-template-columns: repeat(3, 1fr); }
   .steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
