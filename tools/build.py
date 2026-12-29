@@ -13,6 +13,8 @@ from copy_text import COPY
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://tinycoach.zhangshifeng.dev/"
 UPDATED = "2026-12-29"
+# Japanese-only pages under /ja/guide/, written by hand: path -> last change. "" is the index.
+GUIDES = {"": "2026-12-29", "apple-watch-strength/": "2026-12-29"}
 EMAIL = "f.shera.09@gmail.com"
 LANGS = {"ja": ("ja", "日本語"), "en": ("en", "English"), "zh-hans": ("zh-Hans", "简体中文")}
 STORE = {"ja": "jp/app", "en": "app", "zh-hans": "cn/app"}
@@ -167,6 +169,10 @@ def page(lang, base, is_root=False):
         for p in LANGS
         if p != lang
     )
+    guide = guide_index = ""
+    if lang == "ja":
+        guide = f'\n<p class="sub"><a href="{base}ja/guide/apple-watch-strength/">Apple Watchで筋トレを記録する方法</a></p>'
+        guide_index = f'\n<a href="{base}ja/guide/">ガイド</a>'
     text = f"""<!doctype html>
 <html lang="{code}">
 <head>
@@ -208,7 +214,7 @@ def page(lang, base, is_root=False):
 <section class="devices wrap" id="devices">
 <div class="copy">
 <h2>{c["devices_title"]}</h2>
-<p class="sub">{e(c["devices_text"])}</p>
+<p class="sub">{e(c["devices_text"])}</p>{guide}
 <div class="watch"><img src="{a}screens/{lang}-watch-next.webp" width="416" height="496" alt="{e(c["next_alt"])}" loading="lazy"></div>
 </div>
 <table>
@@ -289,7 +295,7 @@ def page(lang, base, is_root=False):
 </main>
 <footer class="wrap">
 <span>© 2026 Shifeng Zhang</span>
-<nav aria-label="{e(c["footer_label"])}">
+<nav aria-label="{e(c["footer_label"])}">{guide_index}
 <a href="{base}privacy/#{"zh" if lang == "zh-hans" else lang}">{e(c["privacy"])}</a>
 <a href="#support">{e(c["support_title"])}</a>
 <a href="https://www.instagram.com/tinycoach_app/">Instagram</a>
@@ -313,6 +319,7 @@ def main():
         f'<xhtml:link rel="alternate" hreflang="{code}" href="{SITE}{p}/"/>' for p, (code, _) in LANGS.items()
     ) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}ja/"/>'
     urls = "".join(f"  <url><loc>{SITE}{p}/</loc><lastmod>{UPDATED}</lastmod>{links}</url>\n" for p in LANGS)
+    urls += "".join(f"  <url><loc>{SITE}ja/guide/{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in GUIDES.items())
     urls += f"  <url><loc>{SITE}privacy/</loc><lastmod>2026-11-15</lastmod></url>\n"
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

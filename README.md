@@ -18,8 +18,6 @@ python3 tools/build.py
 
 ## Adding a guide article
 
-`/ja/guide/` stays offline until there is an article.
-
 1. Copy `tools/templates/ja/guide/article.html.tmpl` to `ja/guide/<slug>/index.html` and fill in every `{{…}}`. Use `guide_<topic>` as the App Store `ct` value.
-2. For the first article, also copy `index.html.tmpl` to `ja/guide/index.html`, and link to it from the Japanese landing page.
-3. Add the new addresses to the sitemap in `tools/build.py`.
+2. Add it to the list in `ja/guide/index.html`.
+3. Add its path and date to `GUIDES` in `tools/build.py` for the sitemap, then run the build.
